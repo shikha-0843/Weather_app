@@ -27,6 +27,12 @@ The application displays weather details for the searched city along with an int
 
 **Note:** The `config.js` file is excluded from this repository to avoid accidentally uploading the API key.
 
+## Screenshots
+
+### Weather App Preview
+
+![Weather App Screenshot](Screenshot%202026-12-15%20215412.png)
+
 ## Author
 Shikha Yadav
 
